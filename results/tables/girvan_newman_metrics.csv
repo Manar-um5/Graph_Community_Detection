@@ -1,0 +1,2 @@
+algorithm,communities,modularity,nmi,ari,communities_main,nmi_main,ari_main,runtime_seconds
+Girvan-Newman approximatif,67,0.0012045125957821734,0.1303245460505474,0.00204156579447881,48,0.1066202785030057,0.002774064006953286,90.59331370799919
